@@ -1,1 +1,2 @@
 2024-01-15 14:21 - initial commit: Neural Network From Scratch setup
+2024-01-23 19:29 - train baseline model: 2024-01-23 19:29
