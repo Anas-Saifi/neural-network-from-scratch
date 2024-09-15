@@ -18,3 +18,4 @@
 2024-06-25 17:16 - update README with new results: 2024-06-25 17:16
 2024-08-03 12:53 - refactor training code: 2024-08-03 12:53
 2024-08-04 21:17 - add data visualization: 2024-08-04 21:17
+2024-09-15 14:53 - experiment with new features: 2024-09-15 14:53
