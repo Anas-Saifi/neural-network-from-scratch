@@ -20,3 +20,4 @@
 2024-08-04 21:17 - add data visualization: 2024-08-04 21:17
 2024-09-15 14:53 - experiment with new features: 2024-09-15 14:53
 2024-09-21 15:07 - save best model checkpoint: 2024-09-21 15:07
+2024-10-01 13:01 - evaluate model performance: 2024-10-01 13:01
