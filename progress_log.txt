@@ -42,3 +42,4 @@
 2025-05-04 19:26 - update README with new results: 2025-05-04 19:26
 2025-05-05 14:37 - refactor training code: 2025-05-05 14:37
 2025-05-21 17:40 - add data visualization: 2025-05-21 17:40
+2025-06-05 19:25 - experiment with new features: 2025-06-05 19:25
