@@ -55,3 +55,4 @@
 2025-09-08 09:27 - refactor training code: 2025-09-08 09:27
 2025-09-16 17:27 - add data visualization: 2025-09-16 17:27
 2025-10-05 15:26 - experiment with new features: 2025-10-05 15:26
+2025-10-09 13:22 - save best model checkpoint: 2025-10-09 13:22
