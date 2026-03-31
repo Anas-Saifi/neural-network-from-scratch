@@ -84,3 +84,4 @@
 2026-03-21 16:25 - fix training instability: 2026-03-21 16:25
 2026-03-21 19:07 - add learning rate scheduling: 2026-03-21 19:07
 2026-03-28 20:18 - train baseline model: 2026-03-28 20:18
+2026-03-31 08:26 - tune hyperparameters: 2026-03-31 08:26
