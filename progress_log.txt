@@ -97,3 +97,4 @@
 2026-05-28 19:20 - add learning rate scheduling: 2026-05-28 19:20
 2026-05-29 17:14 - train baseline model: 2026-05-29 17:14
 2026-06-02 21:50 - tune hyperparameters: 2026-06-02 21:50
+2026-06-07 11:14 - add evaluation metrics: 2026-06-07 11:14
